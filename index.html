@@ -1,0 +1,83 @@
+cat > index.html << 'EOF'
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TrueTally – Privacy Policy</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; background: #f9f9f9; color: #1a1a1a; }
+  .header { background: #080d14; color: white; padding: 24px 32px; display: flex; align-items: center; gap: 12px; }
+  .header .logo { font-family: monospace; font-size: 20px; font-weight: 700; letter-spacing: 0.1em; }
+  .header .logo span { color: #00c47e; }
+  .container { max-width: 800px; margin: 48px auto; padding: 0 24px 80px; }
+  h1 { font-size: 32px; font-weight: 700; margin-bottom: 8px; }
+  .updated { color: #666; font-size: 13px; margin-bottom: 40px; display: block; }
+  h2 { font-size: 17px; font-weight: 600; margin-top: 36px; margin-bottom: 10px; border-left: 3px solid #00c47e; padding-left: 12px; }
+  p { font-size: 15px; color: #333; line-height: 1.7; margin-bottom: 12px; }
+  ul { padding-left: 20px; margin-bottom: 12px; }
+  li { font-size: 15px; color: #333; line-height: 1.8; }
+  a { color: #00c47e; text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  .badge { display: inline-block; background: #080d14; color: #00c47e; font-family: monospace; font-size: 11px; padding: 3px 10px; border-radius: 3px; border: 1px solid #00c47e; margin-bottom: 32px; }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="logo">TRUE<span>TALLY</span></div>
+</div>
+<div class="container">
+  <h1>Privacy Policy</h1>
+  <span class="updated">Last updated: May 2025</span>
+  <span class="badge">NO DATA COLLECTED · NO SERVERS · LOCAL ONLY</span>
+
+  <h2>Overview</h2>
+  <p>TrueTally is a Chrome extension that performs AI-powered forensic analysis of financial PDF reports. We are committed to protecting your privacy. This policy explains exactly what data is handled, how it is used, and your rights as a user.</p>
+
+  <h2>Data Stored Locally On Your Device</h2>
+  <p>TrueTally stores the following data locally on your device only using Chrome's built-in storage API. This data never leaves your device to any TrueTally server:</p>
+  <ul>
+    <li>Your DeepSeek API key</li>
+    <li>An audit usage counter (tracks number of free audits used)</li>
+    <li>License key and validation status</li>
+    <li>Key financial metrics you choose to save for quarter-over-quarter comparison</li>
+  </ul>
+
+  <h2>Data We Do Not Collect</h2>
+  <ul>
+    <li>We do not collect your name, email address, or any personally identifiable information</li>
+    <li>We do not collect or store the PDF files you upload</li>
+    <li>We do not track your browsing history or web activity</li>
+    <li>We do not use analytics, tracking pixels, or cookies</li>
+    <li>We do not operate any servers that receive your data</li>
+    <li>We do not collect financial information about you personally</li>
+  </ul>
+
+  <h2>How PDF Analysis Works</h2>
+  <p>When you run a forensic audit, text extracted from your PDF is sent directly from your browser to the DeepSeek API (api.deepseek.com) using your own personal API key. TrueTally acts only as an interface — we never receive, store, or process your financial documents on any infrastructure we control.</p>
+
+  <h2>Third-Party Services</h2>
+  <p>TrueTally uses one third-party service:</p>
+  <ul>
+    <li><strong>DeepSeek API</strong> — for AI analysis of extracted report text. Your use is subject to <a href="https://platform.deepseek.com/privacy" target="_blank">DeepSeek's Privacy Policy</a>. Your API key and report text go directly from your browser to DeepSeek.</li>
+  </ul>
+
+  <h2>Data Sharing</h2>
+  <p>We do not sell, trade, rent, or transfer your data to any third parties under any circumstances. We do not use your data for advertising, profiling, or any purpose unrelated to the extension's core function.</p>
+
+  <h2>Deleting Your Data</h2>
+  <p>All locally stored data can be deleted at any time by opening TrueTally Settings and clicking <strong>Clear All Data</strong>. Uninstalling the extension also removes all locally stored data.</p>
+
+  <h2>Children's Privacy</h2>
+  <p>TrueTally is not directed at children under the age of 13 and we do not knowingly collect any data from children.</p>
+
+  <h2>Changes To This Policy</h2>
+  <p>If we make material changes to this privacy policy, we will update the date at the top of this page. Continued use of the extension after changes constitutes acceptance of the updated policy.</p>
+
+  <h2>Contact</h2>
+  <p>Questions about this privacy policy? Open an issue at <a href="https://github.com/willz303/TrueTally/issues" target="_blank">github.com/willz303/TrueTally</a>.</p>
+</div>
+</body>
+</html>
+EOF
